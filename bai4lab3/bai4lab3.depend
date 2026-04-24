@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1777010096 source:c:\msys64\mingw64\bai4lab3\main.cpp
+	<iostream>
+	"cArray.h"
+
+1777010096 c:\msys64\mingw64\bai4lab3\include\carray.h
+
+1777010096 source:c:\msys64\mingw64\bai4lab3\src\carray.cpp
+	"cArray.h"
+	<iostream>
+	<cmath>
+	<algorithm>
+

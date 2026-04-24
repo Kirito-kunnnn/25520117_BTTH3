@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1777000482 source:c:\msys64\mingw64\bai2lab3\main.cpp
+	<iostream>
+	<limits>
+	"cDaGiac.h"
+
+1777000482 c:\msys64\mingw64\bai2lab3\include\cdagiac.h
+	"cDiem.h"
+
+1777000482 c:\msys64\mingw64\bai2lab3\include\cdiem.h
+
+1777000481 source:c:\msys64\mingw64\bai2lab3\src\cdagiac.cpp
+	"cDaGiac.h"
+	<iostream>
+	<cmath>
+
+1777000481 source:c:\msys64\mingw64\bai2lab3\src\cdiem.cpp
+	"cDiem.h"
+	<iostream>
+	<cmath>
+	<limits>
+

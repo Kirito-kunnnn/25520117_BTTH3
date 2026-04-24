@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1776996163 source:c:\msys64\mingw64\bai1lab3\src\ctamgiac.cpp
+	"cTamGiac.h"
+	<iostream>
+	<cmath>
+
+1776996169 c:\msys64\mingw64\bai1lab3\include\ctamgiac.h
+	"Diem.h"
+
+1776996162 source:c:\msys64\mingw64\bai1lab3\main.cpp
+	<iostream>
+	<limits>
+	<string>
+	"cTamGiac.h"
+
+1776996162 source:c:\msys64\mingw64\bai1lab3\src\diem.cpp
+	"Diem.h"
+	<iostream>
+	<cmath>
+	<limits>
+
+1776996163 c:\msys64\mingw64\bai1lab3\include\diem.h
+

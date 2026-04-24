@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1777037091 source:c:\msys64\mingw64\bai5lab3\main.cpp
+	"cDaThuc.h"
+
+1777037091 c:\msys64\mingw64\bai5lab3\include\cdathuc.h
+	<iostream>
+	<vector>
+
+1777037091 source:c:\msys64\mingw64\bai5lab3\src\cdathuc.cpp
+	"cDaThuc.h"
+	<cmath>
+	<algorithm>
+

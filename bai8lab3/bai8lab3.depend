@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1777040499 source:c:\msys64\mingw64\bai8lab3\main.cpp
+	"cNhanVienSX.h"
+	<algorithm>
+
+1777040499 c:\msys64\mingw64\bai8lab3\include\cnhanviensx.h
+	<iostream>
+	<string>
+	<vector>
+
+1777040499 source:c:\msys64\mingw64\bai8lab3\src\cnhanviensx.cpp
+	"cNhanVienSX.h"
+
